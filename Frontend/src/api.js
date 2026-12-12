@@ -1,4 +1,4 @@
-const URL = 'http://localhost:3000/api';
+const URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
 
 export async function api(caminho, metodo = 'GET', corpo) {
   const resp = await fetch(URL + caminho, {
