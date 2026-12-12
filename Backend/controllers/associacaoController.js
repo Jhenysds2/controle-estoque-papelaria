@@ -1,7 +1,5 @@
 const db = require('../models/db');
 
-const db = require('../models/db');
-
 // Lista os fornecedores associados a um produto
 function listarPorProduto(req, res) {
   const produtoId = Number(req.params.produtoId);
